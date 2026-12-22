@@ -1,31 +1,13 @@
 # Data Structures and Algorithms in Java
 
-A reference collection of Java implementations and practice exercises, organized by topic. It covers data structures, classic algorithms and multiple approaches to common problems.
+This repository contains Java implementations of various Data Structures and Algorithms that I have practiced and implemented.
 
-## Topic map
+## Table of Contents
 
-| Area | Examples in the repository |
-| --- | --- |
-| Arrays and hashing | `ArrayLists/`, `Hashing/`: pair sums, anagrams, subarrays and set operations |
-| Trees | `BinaryTree/`, `BinarySearchTree/`, `Tries/`, `SegmentTrees/`, `Heaps/` |
-| Linear data structures | `LinkedList/`, `Queue/`, `Stack/` |
-| Graph algorithms | `Graph/`: Dijkstra, Bellman-Ford, Kruskal, Prim, strongly connected components and topological sorting |
-| Dynamic programming | `DynamicProgramming/`: knapsack, LCS, LIS, coin change, edit distance and matrix-chain multiplication |
-| Search and optimization | `BackTracking/`, `GreedyAlgorithms/`: Sudoku, N-queens, permutations and scheduling |
+1. [Introduction](#introduction)
 
-Several DP folders include separate recursive, memoized and tabulated implementations.
+## Introduction
 
-## Run an example
+This repository serves as a collection of Data Structures and Algorithms implemented in Java. Each algorithm or data structure is organized into its own directory, and the code is well-documented for better understanding.
 
-Install a Java Development Kit (JDK), clone the repository, and work from its root. Many exercises expose a `main` method. For example:
-
-```bash
-javac Graph/DijkstraAlgorithm.java
-java Graph.DijkstraAlgorithm
-```
-
-Read an exercise's package declaration and input assumptions before compiling it. This collection is not a single packaged application and does not have a unified test runner. The example path and main method were verified by source inspection; compilation was not executed.
-
-## How to use the collection
-
-Compare alternative implementations, work through sample inputs and add independent tests for boundary cases and complexity tradeoffs.
+Feel free to explore the code, learn from it, and use it as a reference for your own projects or learning purposes.
